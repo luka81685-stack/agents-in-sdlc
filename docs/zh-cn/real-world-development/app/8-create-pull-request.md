@@ -3,7 +3,7 @@ title: "第 8 课 - 创建并合并功能 PR"
 description: "一并审查筛选功能、指令、技能更新、QA 配置文件和测试，然后创建 PR 并使用 Agent Merge。"
 authors:
   - geektrainer
-lastUpdated: 2026-09-17
+lastUpdated: 2026-10-22
 ---
 
 筛选实现、指令更新、技能更新、质量保证 (QA) 配置文件和测试已保存在同一分支上。现在一并审查这些内容，并创建拉取请求。你已自行合并星级评分拉取请求 (PR)；这次将让 **Agent Merge** 管理该流程。
@@ -34,7 +34,7 @@ lastUpdated: 2026-09-17
 1. 使用智能体选择器选择 **Default agent**。
 2. 选择 **Create PR** 旁的下拉菜单。
 3. 选择 **Agent merge**。按钮将更改为 **Agent merge**。
-4. 选择 **Agent merge**，启动 agent merge 流程。
+4. 选择 **Agent Merge** 按钮，启动流程。仅从下拉菜单选择该选项并不会启动流程。
 
 Agent merge 流程随即启动。它将：
 
@@ -47,8 +47,16 @@ Agent merge 流程随即启动。它将：
 
 让 Agent merge 在所有检查通过后合并 PR。
 
-5. 选择 **Agent merge** 旁的下拉菜单。
-6. 确保 **Merge pull request** 旁有勾选标记。
+5. 审查 PR 差异和验证证据，然后再授予合并权限。
+6. 选择 **Agent Merge** 旁的下拉菜单。
+7. 确认 **Merge pull request** 旁有勾选标记。
+8. 明确要求智能体合并：
+
+    ```plaintext
+    Merge the PR once all required checks and approvals pass. Do not bypass repository protections.
+    ```
+
+9. 跟进进度并解决报告的阻碍。确认 PR 状态为 **Merged** 后再继续；启用合并权限或智能体仍在运行，都不能证明 PR 已成功合并。
 
 > [!IMPORTANT]
 > Agent Merge 不会绕过存储库保护或缺失的权限。解决这些阻塞项后再继续。

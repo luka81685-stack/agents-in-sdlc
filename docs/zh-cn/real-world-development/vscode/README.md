@@ -1,6 +1,7 @@
 ---
 slug: zh-cn/real-world-development/vscode
 title: "VS Code"
+description: "在 Visual Studio Code 和 GitHub Codespaces 中使用 GitHub Copilot，体验 Copilot Chat 智能体模式、MCP 服务器和自定义智能体。"
 authors:
   - geektrainer
 lastUpdated: 2026-06-30
